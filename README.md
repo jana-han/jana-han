@@ -1,14 +1,16 @@
 # Janahan Thavendran
-**AI & Platform Product Leader** · Agentic AI, ML, APIs & Payments · Dubai · London
+**Product & Technology Leader** · Production AI & Payments Platforms · Dubai
 
-I've built AI products since 2017, from ML recommendations at 8,000 merchants to agentic RAG systems, on top of payments and API platforms that moved $1B+ GMV. I started as a software engineer, and I still build.
+I lead product and technology for production AI and payments platforms. In AI, I focus on what decides whether it holds up in production: testing, cost, guardrails and human review. In payments, I take a business from launch to scale and keep every transaction matched to the books. I've built AI products since 2017, started as a software engineer, and I still build.
 
 **Selected impact**
-- +8% order value from ML recommendations taken from experiment to production
-- 2x leads closed with a RAG assistant for revenue teams
-- $50M monthly GMV within 6 months from a PayFac launched from $0
-- 3x API adoption and 50+ partners connected through open APIs and middleware
-- Led 6+ PMs, 2 designers and 2 analysts across 10+ markets at Delivery Hero
+- 2x leads closed with a RAG sales assistant (client work at Prodaptix, I owned the product)
+- 30–40% lower AI cost per conversation on the same assistant, through model routing and bounded context
+- $50M monthly GMV within 6 months from a PayFac launched from $0 (Delivery Hero company outcome, I led product strategy and launch)
+- 85% fewer payments that didn't match the books, with reconciliation built as a service
+- Managed 10 people (6 PMs, 2 designers, 2 analysts) at Delivery Hero, co-owning the payments P&L across 10+ markets
+
+**Platform foundation** (supporting capability): the multi-tenant platform behind 8,000 merchants, open APIs and a developer portal, and 50+ partner integrations.
 
 **Hands-on with** Python · SQL · MCP · RAG and evals · Claude · Cursor · n8n
 
@@ -20,4 +22,4 @@ I've built AI products since 2017, from ML recommendations at 8,000 merchants to
 - `product-playbooks` — the frameworks I use: AI launch checklist, partner scorecard, decision template
 
 **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
-**Open to** Head of Product and Lead / Senior Lead PM roles in AI and platforms · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://cv.janahan.io)
+**Open to** Director of Product & Technology and Head of Product roles · UK, EU and North America, relocation or remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
