@@ -18,6 +18,7 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 
 **What's here**
 - `refund-agent-mcp` — an MCP server for payment tools, built for safe, auditable agents
+- [`MCP-ErrorShield`](https://github.com/jana-han/MCP-ErrorShield) — open source stdio proxy that turns MCP tool errors into steps an agent can act on
 - `rag-eval-harness` — a small RAG assistant with an evaluation gate in CI
 - `product-playbooks` — the frameworks I use: AI launch checklist, partner scorecard, decision template
 
