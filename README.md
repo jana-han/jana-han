@@ -23,4 +23,4 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 - `product-playbooks` — the frameworks I use: AI launch checklist, partner scorecard, decision template
 
 **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
-**Open to** senior product roles and consulting in Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
+**Open to** Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
