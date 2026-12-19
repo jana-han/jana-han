@@ -1,7 +1,7 @@
 # Janahan Thavendran
-**Product & Technology Leader** · Production AI & Payments Platforms · Dubai
+**Senior Product Leader** · Applied AI & Payments · Dubai
 
-I lead product and technology for production AI and payments platforms. In AI, I focus on what decides whether it holds up in production: testing, cost, guardrails and human review. In payments, I take a business from launch to scale and keep every transaction matched to the books. I've built AI products since 2017, started as a software engineer, and I still build.
+I build and ship product for production AI and payments platforms. In AI, I focus on what decides whether it holds up in production: testing, cost, guardrails and human review. In payments, I take a business from launch to scale and keep every transaction matched to the books. I've built AI products since 2017, started as a software engineer, and I still build.
 
 **Selected impact**
 - 2x leads closed with a RAG sales assistant (client work at Prodaptix, I owned the product)
@@ -22,4 +22,4 @@ I lead product and technology for production AI and payments platforms. In AI, I
 - `product-playbooks` — the frameworks I use: AI launch checklist, partner scorecard, decision template
 
 **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
-**Open to** Director of Product & Technology and Head of Product roles · UK, EU and North America, relocation or remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
+**Open to** senior product roles and consulting in Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
