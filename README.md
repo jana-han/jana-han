@@ -17,10 +17,8 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 **Currently exploring** evaluation for multi-step agents, and what payments infrastructure teaches us about making agents safe
 
 **What's here**
-- `refund-agent-mcp` — an MCP server for payment tools, built for safe, auditable agents
 - [`MCP-ErrorShield`](https://github.com/jana-han/MCP-ErrorShield) — open source stdio proxy that turns MCP tool errors into steps an agent can act on
-- `rag-eval-harness` — a small RAG assistant with an evaluation gate in CI
-- `product-playbooks` — the frameworks I use: AI launch checklist, partner scorecard, decision template
+- [`payments-ops-mcp`](https://github.com/jana-han/payments-ops-mcp) — an MCP server that reconciles ledger, payment provider and bank, triages chargebacks and never moves money
 
-**Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
+**Profile page:** [jana-han.github.io](https://jana-han.github.io/) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
 **Open to** Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
