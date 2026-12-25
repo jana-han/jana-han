@@ -19,6 +19,7 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 **What's here**
 - [`MCP-ErrorShield`](https://github.com/jana-han/MCP-ErrorShield) — open source stdio proxy that turns MCP tool errors into steps an agent can act on
 - [`payments-ops-mcp`](https://github.com/jana-han/payments-ops-mcp) — an MCP server that reconciles ledger, payment provider and bank, triages chargebacks and never moves money
+- [`LLM_ToolCall`](https://github.com/jana-han/LLM_ToolCall) — governed tool calling: the model proposes, deterministic code decides
 
 **Profile page:** [jana-han.github.io](https://jana-han.github.io/) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
 **Open to** Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
