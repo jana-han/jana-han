@@ -23,6 +23,3 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 
 **Profile page:** [jana-han.github.io](https://jana-han.github.io/) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
 **Open to** Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
-
-
-<a href="https://gitscore.live/jana-han"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/jana-han?style=card&theme=dark" /><img src="https://gitscore.live/api/badge/jana-han?style=card" alt="GitScore for jana-han" /></picture></a>
