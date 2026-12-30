@@ -16,10 +16,15 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 
 **Currently exploring** evaluation for multi-step agents, and what payments infrastructure teaches us about making agents safe
 
-**What's here**
-- [`MCP-ErrorShield`](https://github.com/jana-han/MCP-ErrorShield) — open source stdio proxy that turns MCP tool errors into steps an agent can act on
-- [`payments-ops-mcp`](https://github.com/jana-han/payments-ops-mcp) — an MCP server that reconciles ledger, payment provider and bank, triages chargebacks and never moves money
-- [`LLM_ToolCall`](https://github.com/jana-han/LLM_ToolCall) — governed tool calling: the model proposes, deterministic code decides
+**What's here: making AI agents reliable with real tools**
 
-**Profile page:** [jana-han.github.io](https://jana-han.github.io/) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
+| Layer | Project | What it does |
+| --- | --- | --- |
+| What the agent reads | [`MCP-ErrorShield`](https://github.com/jana-han/MCP-ErrorShield) | Stdio proxy that turns MCP tool errors into steps an agent can act on. Observe mode first, rewriting opt-in |
+| What actually runs | [`LLM_ToolCall`](https://github.com/jana-han/LLM_ToolCall) | Governed tool calling in Python and TypeScript: the model proposes, deterministic code decides. On PyPI and npm |
+| A real domain | [`payments-ops-mcp`](https://github.com/jana-han/payments-ops-mcp) | MCP server that reconciles ledger, payment provider and bank, triages chargebacks and never moves money |
+
+Also: [`rag-production-kit`](https://github.com/jana-han/rag-production-kit) (grounded answers with checks on every answer). All are my own projects: early, tested, and not yet run in production.
+
+**Site:** [janahan.io](https://janahan.io) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
 **Open to** Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
