@@ -4,7 +4,7 @@
 I build and ship product for production AI and payments platforms. In AI, I focus on what decides whether it holds up in production: testing, cost, guardrails and human review. In payments, I take a business from launch to scale and keep every transaction matched to the books. I've built AI products since 2017, started as a software engineer, and I still build.
 
 **Selected impact**
-- 2x leads closed with a RAG sales assistant (client work at Prodaptix, I owned the product)
+- 2x leads closed with a RAG sales assistant (Prodaptix, contract product role; I owned the product)
 - 30–40% lower AI cost per conversation on the same assistant, through model routing and bounded context
 - $50M monthly GMV within 6 months from a PayFac launched from $0 (Delivery Hero company outcome, I led product strategy and launch)
 - 85% fewer payments that didn't match the books, with reconciliation built as a service
@@ -27,4 +27,4 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 Also: [`rag-production-kit`](https://github.com/jana-han/rag-production-kit) (grounded answers with checks on every answer). All are my own projects: early, tested, and not yet run in production.
 
 **Site:** [janahan.io](https://janahan.io) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
-**Open to** Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
+**Open to** full-time Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
