@@ -1,5 +1,5 @@
 # Janahan Thavendran
-aiatlas-claim-a41450e2030a7dd5
+
 **Senior Technical Product Leader** · Applied AI & Payments · Dubai
 
 I build and ship product for production AI and payments platforms. In AI, I focus on what decides whether it holds up in production: testing, cost, guardrails and human review. In payments, I take a business from launch to scale and keep every transaction matched to the books. I've built AI products since 2017, started as a software engineer, and I still build.
