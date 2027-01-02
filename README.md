@@ -29,3 +29,6 @@ Also: [`rag-production-kit`](https://github.com/jana-han/rag-production-kit) (gr
 
 **Site:** [janahan.io](https://janahan.io) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
 **Open to** full-time Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
+
+
+[![GitScore for jana-han](https://gitscore.live/api/badge/jana-han)](https://gitscore.live/jana-han)
