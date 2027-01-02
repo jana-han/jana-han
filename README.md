@@ -21,11 +21,19 @@ I build and ship product for production AI and payments platforms. In AI, I focu
 
 | Layer | Project | What it does |
 | --- | --- | --- |
-| What the agent reads | [`MCP-ErrorShield`](https://github.com/jana-han/MCP-ErrorShield) | Stdio proxy that turns MCP tool errors into steps an agent can act on. Observe mode first, rewriting opt-in |
-| What actually runs | [`LLM_ToolCall`](https://github.com/jana-han/LLM_ToolCall) | Governed tool calling in Python and TypeScript: the model proposes, deterministic code decides. On PyPI and npm |
+| What the agent can reach | [`MCPHub`](https://github.com/jana-han/MCPHub-MCP-Server-Registry) | MCP server registry and gateway: per-agent tool grants, human approval for risky tools, a log of every call |
+| What the agent reads | [`MCP-ErrorShield`](https://github.com/jana-han/MCP-ErrorShield) | Stdio proxy that strips human-only steps from MCP tool errors, or (opt-in) rewrites them into a next step. On npm |
+| What actually runs | [`LLM_ToolCall`](https://github.com/jana-han/LLM_ToolCall) | Governed tool calling in Python and TypeScript: the model proposes, deterministic code decides. Approvals, safe retries, audit. On PyPI and npm |
 | A real domain | [`payments-ops-mcp`](https://github.com/jana-han/payments-ops-mcp) | MCP server that reconciles ledger, payment provider and bank, triages chargebacks and never moves money |
 
-Also: [`rag-production-kit`](https://github.com/jana-han/rag-production-kit) (grounded answers with checks on every answer). All are my own projects: early, tested, and not yet run in production.
+**Also building**
+- [`rag-production-kit`](https://github.com/jana-han/rag-production-kit): hybrid search for documents, SQL for tables, checks on every answer, and "not found" over an unsupported answer
+- [`HybridLLM`](https://github.com/jana-han/Mobile-On-Device-LLM): Kotlin and Swift SDKs that route between on-device and cloud models (not yet run on phones)
+- [`Order assistant on Google ADK`](https://github.com/jana-han/googleADK): a multi-agent reference app with rules in code, guardrails, evals and per-agent token logging
+
+All are my own projects: early and not yet run in production.
+
+**Upstream:** merged a pagination cursor fix into [`mcp-go`](https://github.com/mark3labs/mcp-go/pull/1683)
 
 **Site:** [janahan.io](https://janahan.io) · **Writing:** [janahan.io/blog](https://janahan.io/blog) · **Architecture log:** [janahan.io/architecture](https://janahan.io/architecture)
 **Open to** full-time Product and Product & Technology roles across Applied AI and payments · Dubai, UAE and remote · [LinkedIn](https://www.linkedin.com/in/tjanahan) · [CV](https://janahan.io/cv)
